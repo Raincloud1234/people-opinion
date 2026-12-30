@@ -1,0 +1,802 @@
+{
+  "all": {
+    "sourceFormat": "native",
+    "version": 1,
+    "name": "人民网观点·全部专栏（书源）",
+    "url": "https://raincloud1234.github.io/people-opinion/book/index.html",
+    "group": "观点",
+    "type": "text",
+    "search": {
+      "url": "{{source.url}}",
+      "list": "a.art",
+      "fields": {
+        "name": "text",
+        "bookUrl": "{{$.href}}"
+      }
+    },
+    "detail": {
+      "fields": {
+        "name": "h1",
+        "tocUrl": "{{source.url}}"
+      }
+    },
+    "toc": {
+      "list": "a.art",
+      "fields": {
+        "title": "text",
+        "url": "{{$.href}}"
+      }
+    },
+    "content": {
+      "text": "#rwb_zw"
+    }
+  },
+  "renmin-ribao-yaolun": {
+    "sourceFormat": "native",
+    "version": 1,
+    "name": "人民日报要论（书源）",
+    "url": "https://raincloud1234.github.io/people-opinion/book/renmin-ribao-yaolun/index.html",
+    "group": "观点",
+    "type": "text",
+    "search": {
+      "url": "{{source.url}}",
+      "list": "a.art",
+      "fields": {
+        "name": "text",
+        "bookUrl": "{{$.href}}"
+      }
+    },
+    "detail": {
+      "fields": {
+        "name": "h1",
+        "tocUrl": "{{source.url}}"
+      }
+    },
+    "toc": {
+      "list": "a.art",
+      "fields": {
+        "title": "text",
+        "url": "{{$.href}}"
+      }
+    },
+    "content": {
+      "text": "#rwb_zw"
+    }
+  },
+  "she_lun": {
+    "sourceFormat": "native",
+    "version": 1,
+    "name": "社论（书源）",
+    "url": "https://raincloud1234.github.io/people-opinion/book/she_lun/index.html",
+    "group": "观点",
+    "type": "text",
+    "search": {
+      "url": "{{source.url}}",
+      "list": "a.art",
+      "fields": {
+        "name": "text",
+        "bookUrl": "{{$.href}}"
+      }
+    },
+    "detail": {
+      "fields": {
+        "name": "h1",
+        "tocUrl": "{{source.url}}"
+      }
+    },
+    "toc": {
+      "list": "a.art",
+      "fields": {
+        "title": "text",
+        "url": "{{$.href}}"
+      }
+    },
+    "content": {
+      "text": "#rwb_zw"
+    }
+  },
+  "benbao-pinglunyuan": {
+    "sourceFormat": "native",
+    "version": 1,
+    "name": "本报评论员（书源）",
+    "url": "https://raincloud1234.github.io/people-opinion/book/benbao-pinglunyuan/index.html",
+    "group": "观点",
+    "type": "text",
+    "search": {
+      "url": "{{source.url}}",
+      "list": "a.art",
+      "fields": {
+        "name": "text",
+        "bookUrl": "{{$.href}}"
+      }
+    },
+    "detail": {
+      "fields": {
+        "name": "h1",
+        "tocUrl": "{{source.url}}"
+      }
+    },
+    "toc": {
+      "list": "a.art",
+      "fields": {
+        "title": "text",
+        "url": "{{$.href}}"
+      }
+    },
+    "content": {
+      "text": "#rwb_zw"
+    }
+  },
+  "ren-zhongping": {
+    "sourceFormat": "native",
+    "version": 1,
+    "name": "任仲平（书源）",
+    "url": "https://raincloud1234.github.io/people-opinion/book/ren-zhongping/index.html",
+    "group": "观点",
+    "type": "text",
+    "search": {
+      "url": "{{source.url}}",
+      "list": "a.art",
+      "fields": {
+        "name": "text",
+        "bookUrl": "{{$.href}}"
+      }
+    },
+    "detail": {
+      "fields": {
+        "name": "h1",
+        "tocUrl": "{{source.url}}"
+      }
+    },
+    "toc": {
+      "list": "a.art",
+      "fields": {
+        "title": "text",
+        "url": "{{$.href}}"
+      }
+    },
+    "content": {
+      "text": "#rwb_zw"
+    }
+  },
+  "ren-ping": {
+    "sourceFormat": "native",
+    "version": 1,
+    "name": "任平（书源）",
+    "url": "https://raincloud1234.github.io/people-opinion/book/ren-ping/index.html",
+    "group": "观点",
+    "type": "text",
+    "search": {
+      "url": "{{source.url}}",
+      "list": "a.art",
+      "fields": {
+        "name": "text",
+        "bookUrl": "{{$.href}}"
+      }
+    },
+    "detail": {
+      "fields": {
+        "name": "h1",
+        "tocUrl": "{{source.url}}"
+      }
+    },
+    "toc": {
+      "list": "a.art",
+      "fields": {
+        "title": "text",
+        "url": "{{$.href}}"
+      }
+    },
+    "content": {
+      "text": "#rwb_zw"
+    }
+  },
+  "zhong-yin": {
+    "sourceFormat": "native",
+    "version": 1,
+    "name": "仲音（书源）",
+    "url": "https://raincloud1234.github.io/people-opinion/book/zhong-yin/index.html",
+    "group": "观点",
+    "type": "text",
+    "search": {
+      "url": "{{source.url}}",
+      "list": "a.art",
+      "fields": {
+        "name": "text",
+        "bookUrl": "{{$.href}}"
+      }
+    },
+    "detail": {
+      "fields": {
+        "name": "h1",
+        "tocUrl": "{{source.url}}"
+      }
+    },
+    "toc": {
+      "list": "a.art",
+      "fields": {
+        "title": "text",
+        "url": "{{$.href}}"
+      }
+    },
+    "content": {
+      "text": "#rwb_zw"
+    }
+  },
+  "renmin-luntan": {
+    "sourceFormat": "native",
+    "version": 1,
+    "name": "人民论坛（书源）",
+    "url": "https://raincloud1234.github.io/people-opinion/book/renmin-luntan/index.html",
+    "group": "观点",
+    "type": "text",
+    "search": {
+      "url": "{{source.url}}",
+      "list": "a.art",
+      "fields": {
+        "name": "text",
+        "bookUrl": "{{$.href}}"
+      }
+    },
+    "detail": {
+      "fields": {
+        "name": "h1",
+        "tocUrl": "{{source.url}}"
+      }
+    },
+    "toc": {
+      "list": "a.art",
+      "fields": {
+        "title": "text",
+        "url": "{{$.href}}"
+      }
+    },
+    "content": {
+      "text": "#rwb_zw"
+    }
+  },
+  "renmin-shiping": {
+    "sourceFormat": "native",
+    "version": 1,
+    "name": "人民时评（书源）",
+    "url": "https://raincloud1234.github.io/people-opinion/book/renmin-shiping/index.html",
+    "group": "观点",
+    "type": "text",
+    "search": {
+      "url": "{{source.url}}",
+      "list": "a.art",
+      "fields": {
+        "name": "text",
+        "bookUrl": "{{$.href}}"
+      }
+    },
+    "detail": {
+      "fields": {
+        "name": "h1",
+        "tocUrl": "{{source.url}}"
+      }
+    },
+    "toc": {
+      "list": "a.art",
+      "fields": {
+        "title": "text",
+        "url": "{{$.href}}"
+      }
+    },
+    "content": {
+      "text": "#rwb_zw"
+    }
+  },
+  "jinritan": {
+    "sourceFormat": "native",
+    "version": 1,
+    "name": "今日谈（书源）",
+    "url": "https://raincloud1234.github.io/people-opinion/book/jinritan/index.html",
+    "group": "观点",
+    "type": "text",
+    "search": {
+      "url": "{{source.url}}",
+      "list": "a.art",
+      "fields": {
+        "name": "text",
+        "bookUrl": "{{$.href}}"
+      }
+    },
+    "detail": {
+      "fields": {
+        "name": "h1",
+        "tocUrl": "{{source.url}}"
+      }
+    },
+    "toc": {
+      "list": "a.art",
+      "fields": {
+        "title": "text",
+        "url": "{{$.href}}"
+      }
+    },
+    "content": {
+      "text": "#rwb_zw"
+    }
+  },
+  "wanghailou": {
+    "sourceFormat": "native",
+    "version": 1,
+    "name": "望海楼（书源）",
+    "url": "https://raincloud1234.github.io/people-opinion/book/wanghailou/index.html",
+    "group": "观点",
+    "type": "text",
+    "search": {
+      "url": "{{source.url}}",
+      "list": "a.art",
+      "fields": {
+        "name": "text",
+        "bookUrl": "{{$.href}}"
+      }
+    },
+    "detail": {
+      "fields": {
+        "name": "h1",
+        "tocUrl": "{{source.url}}"
+      }
+    },
+    "toc": {
+      "list": "a.art",
+      "fields": {
+        "title": "text",
+        "url": "{{$.href}}"
+      }
+    },
+    "content": {
+      "text": "#rwb_zw"
+    }
+  },
+  "jin-sheping": {
+    "sourceFormat": "native",
+    "version": 1,
+    "name": "金社平（书源）",
+    "url": "https://raincloud1234.github.io/people-opinion/book/jin-sheping/index.html",
+    "group": "观点",
+    "type": "text",
+    "search": {
+      "url": "{{source.url}}",
+      "list": "a.art",
+      "fields": {
+        "name": "text",
+        "bookUrl": "{{$.href}}"
+      }
+    },
+    "detail": {
+      "fields": {
+        "name": "h1",
+        "tocUrl": "{{source.url}}"
+      }
+    },
+    "toc": {
+      "list": "a.art",
+      "fields": {
+        "title": "text",
+        "url": "{{$.href}}"
+      }
+    },
+    "content": {
+      "text": "#rwb_zw"
+    }
+  },
+  "huanyu-ping": {
+    "sourceFormat": "native",
+    "version": 1,
+    "name": "寰宇平（书源）",
+    "url": "https://raincloud1234.github.io/people-opinion/book/huanyu-ping/index.html",
+    "group": "观点",
+    "type": "text",
+    "search": {
+      "url": "{{source.url}}",
+      "list": "a.art",
+      "fields": {
+        "name": "text",
+        "bookUrl": "{{$.href}}"
+      }
+    },
+    "detail": {
+      "fields": {
+        "name": "h1",
+        "tocUrl": "{{source.url}}"
+      }
+    },
+    "toc": {
+      "list": "a.art",
+      "fields": {
+        "title": "text",
+        "url": "{{$.href}}"
+      }
+    },
+    "content": {
+      "text": "#rwb_zw"
+    }
+  },
+  "zhongsheng": {
+    "sourceFormat": "native",
+    "version": 1,
+    "name": "钟声（书源）",
+    "url": "https://raincloud1234.github.io/people-opinion/book/zhongsheng/index.html",
+    "group": "观点",
+    "type": "text",
+    "search": {
+      "url": "{{source.url}}",
+      "list": "a.art",
+      "fields": {
+        "name": "text",
+        "bookUrl": "{{$.href}}"
+      }
+    },
+    "detail": {
+      "fields": {
+        "name": "h1",
+        "tocUrl": "{{source.url}}"
+      }
+    },
+    "toc": {
+      "list": "a.art",
+      "fields": {
+        "title": "text",
+        "url": "{{$.href}}"
+      }
+    },
+    "content": {
+      "text": "#rwb_zw"
+    }
+  },
+  "renmin-ruiping": {
+    "sourceFormat": "native",
+    "version": 1,
+    "name": "人民锐评（书源）",
+    "url": "https://raincloud1234.github.io/people-opinion/book/renmin-ruiping/index.html",
+    "group": "观点",
+    "type": "text",
+    "search": {
+      "url": "{{source.url}}",
+      "list": "a.art",
+      "fields": {
+        "name": "text",
+        "bookUrl": "{{$.href}}"
+      }
+    },
+    "detail": {
+      "fields": {
+        "name": "h1",
+        "tocUrl": "{{source.url}}"
+      }
+    },
+    "toc": {
+      "list": "a.art",
+      "fields": {
+        "title": "text",
+        "url": "{{$.href}}"
+      }
+    },
+    "content": {
+      "text": "#rwb_zw"
+    }
+  },
+  "heyin": {
+    "sourceFormat": "native",
+    "version": 1,
+    "name": "和音（书源）",
+    "url": "https://raincloud1234.github.io/people-opinion/book/heyin/index.html",
+    "group": "观点",
+    "type": "text",
+    "search": {
+      "url": "{{source.url}}",
+      "list": "a.art",
+      "fields": {
+        "name": "text",
+        "bookUrl": "{{$.href}}"
+      }
+    },
+    "detail": {
+      "fields": {
+        "name": "h1",
+        "tocUrl": "{{source.url}}"
+      }
+    },
+    "toc": {
+      "list": "a.art",
+      "fields": {
+        "title": "text",
+        "url": "{{$.href}}"
+      }
+    },
+    "content": {
+      "text": "#rwb_zw"
+    }
+  },
+  "jintai-suibi": {
+    "sourceFormat": "native",
+    "version": 1,
+    "name": "金台随笔（书源）",
+    "url": "https://raincloud1234.github.io/people-opinion/book/jintai-suibi/index.html",
+    "group": "观点",
+    "type": "text",
+    "search": {
+      "url": "{{source.url}}",
+      "list": "a.art",
+      "fields": {
+        "name": "text",
+        "bookUrl": "{{$.href}}"
+      }
+    },
+    "detail": {
+      "fields": {
+        "name": "h1",
+        "tocUrl": "{{source.url}}"
+      }
+    },
+    "toc": {
+      "list": "a.art",
+      "fields": {
+        "title": "text",
+        "url": "{{$.href}}"
+      }
+    },
+    "content": {
+      "text": "#rwb_zw"
+    }
+  },
+  "meizhou-jingji": {
+    "sourceFormat": "native",
+    "version": 1,
+    "name": "每周经济评论（书源）",
+    "url": "https://raincloud1234.github.io/people-opinion/book/meizhou-jingji/index.html",
+    "group": "观点",
+    "type": "text",
+    "search": {
+      "url": "{{source.url}}",
+      "list": "a.art",
+      "fields": {
+        "name": "text",
+        "bookUrl": "{{$.href}}"
+      }
+    },
+    "detail": {
+      "fields": {
+        "name": "h1",
+        "tocUrl": "{{source.url}}"
+      }
+    },
+    "toc": {
+      "list": "a.art",
+      "fields": {
+        "title": "text",
+        "url": "{{$.href}}"
+      }
+    },
+    "content": {
+      "text": "#rwb_zw"
+    }
+  },
+  "nuanwen-reping": {
+    "sourceFormat": "native",
+    "version": 1,
+    "name": "暖闻热评（书源）",
+    "url": "https://raincloud1234.github.io/people-opinion/book/nuanwen-reping/index.html",
+    "group": "观点",
+    "type": "text",
+    "search": {
+      "url": "{{source.url}}",
+      "list": "a.art",
+      "fields": {
+        "name": "text",
+        "bookUrl": "{{$.href}}"
+      }
+    },
+    "detail": {
+      "fields": {
+        "name": "h1",
+        "tocUrl": "{{source.url}}"
+      }
+    },
+    "toc": {
+      "list": "a.art",
+      "fields": {
+        "title": "text",
+        "url": "{{$.href}}"
+      }
+    },
+    "content": {
+      "text": "#rwb_zw"
+    }
+  },
+  "guoji-luntan": {
+    "sourceFormat": "native",
+    "version": 1,
+    "name": "国际论坛（书源）",
+    "url": "https://raincloud1234.github.io/people-opinion/book/guoji-luntan/index.html",
+    "group": "观点",
+    "type": "text",
+    "search": {
+      "url": "{{source.url}}",
+      "list": "a.art",
+      "fields": {
+        "name": "text",
+        "bookUrl": "{{$.href}}"
+      }
+    },
+    "detail": {
+      "fields": {
+        "name": "h1",
+        "tocUrl": "{{source.url}}"
+      }
+    },
+    "toc": {
+      "list": "a.art",
+      "fields": {
+        "title": "text",
+        "url": "{{$.href}}"
+      }
+    },
+    "content": {
+      "text": "#rwb_zw"
+    }
+  },
+  "renminwang-guandian": {
+    "sourceFormat": "native",
+    "version": 1,
+    "name": "人民网观点（书源）",
+    "url": "https://raincloud1234.github.io/people-opinion/book/renminwang-guandian/index.html",
+    "group": "观点",
+    "type": "text",
+    "search": {
+      "url": "{{source.url}}",
+      "list": "a.art",
+      "fields": {
+        "name": "text",
+        "bookUrl": "{{$.href}}"
+      }
+    },
+    "detail": {
+      "fields": {
+        "name": "h1",
+        "tocUrl": "{{source.url}}"
+      }
+    },
+    "toc": {
+      "list": "a.art",
+      "fields": {
+        "title": "text",
+        "url": "{{$.href}}"
+      }
+    },
+    "content": {
+      "text": "#rwb_zw"
+    }
+  },
+  "yishiping": {
+    "sourceFormat": "native",
+    "version": 1,
+    "name": "壹时评（书源）",
+    "url": "https://raincloud1234.github.io/people-opinion/book/yishiping/index.html",
+    "group": "观点",
+    "type": "text",
+    "search": {
+      "url": "{{source.url}}",
+      "list": "a.art",
+      "fields": {
+        "name": "text",
+        "bookUrl": "{{$.href}}"
+      }
+    },
+    "detail": {
+      "fields": {
+        "name": "h1",
+        "tocUrl": "{{source.url}}"
+      }
+    },
+    "toc": {
+      "list": "a.art",
+      "fields": {
+        "title": "text",
+        "url": "{{$.href}}"
+      }
+    },
+    "content": {
+      "text": "#rwb_zw"
+    }
+  },
+  "huanqiu-sheping": {
+    "sourceFormat": "native",
+    "version": 1,
+    "name": "环球时报社评（书源）",
+    "url": "https://raincloud1234.github.io/people-opinion/book/huanqiu-sheping/index.html",
+    "group": "观点",
+    "type": "text",
+    "search": {
+      "url": "{{source.url}}",
+      "list": "a.art",
+      "fields": {
+        "name": "text",
+        "bookUrl": "{{$.href}}"
+      }
+    },
+    "detail": {
+      "fields": {
+        "name": "h1",
+        "tocUrl": "{{source.url}}"
+      }
+    },
+    "toc": {
+      "list": "a.art",
+      "fields": {
+        "title": "text",
+        "url": "{{$.href}}"
+      }
+    },
+    "content": {
+      "text": "#rwb_zw"
+    }
+  },
+  "guancanghai": {
+    "sourceFormat": "native",
+    "version": 1,
+    "name": "观沧海（书源）",
+    "url": "https://raincloud1234.github.io/people-opinion/book/guancanghai/index.html",
+    "group": "观点",
+    "type": "text",
+    "search": {
+      "url": "{{source.url}}",
+      "list": "a.art",
+      "fields": {
+        "name": "text",
+        "bookUrl": "{{$.href}}"
+      }
+    },
+    "detail": {
+      "fields": {
+        "name": "h1",
+        "tocUrl": "{{source.url}}"
+      }
+    },
+    "toc": {
+      "list": "a.art",
+      "fields": {
+        "title": "text",
+        "url": "{{$.href}}"
+      }
+    },
+    "content": {
+      "text": "#rwb_zw"
+    }
+  },
+  "qita-guandian": {
+    "sourceFormat": "native",
+    "version": 1,
+    "name": "其他观点栏目（书源）",
+    "url": "https://raincloud1234.github.io/people-opinion/book/qita-guandian/index.html",
+    "group": "观点",
+    "type": "text",
+    "search": {
+      "url": "{{source.url}}",
+      "list": "a.art",
+      "fields": {
+        "name": "text",
+        "bookUrl": "{{$.href}}"
+      }
+    },
+    "detail": {
+      "fields": {
+        "name": "h1",
+        "tocUrl": "{{source.url}}"
+      }
+    },
+    "toc": {
+      "list": "a.art",
+      "fields": {
+        "title": "text",
+        "url": "{{$.href}}"
+      }
+    },
+    "content": {
+      "text": "#rwb_zw"
+    }
+  }
+}
