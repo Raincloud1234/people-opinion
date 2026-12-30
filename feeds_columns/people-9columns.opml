@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0"><head><title>人民网观点 · 9 栏目</title></head><body>
+  <outline type="rss" text="人民日报要论" title="人民日报要论" xmlUrl="https://Raincloud1234.github.io/people-opinion/feeds_columns/renmin-ribao-yaolun.xml" htmlUrl="https://opinion.people.com.cn"/>
+  <outline type="rss" text="社论" title="社论" xmlUrl="https://Raincloud1234.github.io/people-opinion/feeds_columns/she_lun.xml" htmlUrl="https://opinion.people.com.cn/GB/8213/49160/index.html"/>
+  <outline type="rss" text="本报评论员" title="本报评论员" xmlUrl="https://Raincloud1234.github.io/people-opinion/feeds_columns/benbao-pinglunyuan.xml" htmlUrl="https://opinion.people.com.cn/GB/8213/49160/index.html"/>
+  <outline type="rss" text="人民论坛" title="人民论坛" xmlUrl="https://Raincloud1234.github.io/people-opinion/feeds_columns/renmin-luntan.xml" htmlUrl="https://opinion.people.com.cn/GB/8213/49160/index.html"/>
+  <outline type="rss" text="人民时评" title="人民时评" xmlUrl="https://Raincloud1234.github.io/people-opinion/feeds_columns/renmin-shiping.xml" htmlUrl="https://opinion.people.com.cn/GB/115352"/>
+  <outline type="rss" text="今日谈" title="今日谈" xmlUrl="https://Raincloud1234.github.io/people-opinion/feeds_columns/jinritan.xml" htmlUrl="https://opinion.people.com.cn/GB/8213/49160/index.html"/>
+  <outline type="rss" text="人民锐评" title="人民锐评" xmlUrl="https://Raincloud1234.github.io/people-opinion/feeds_columns/renmin-ruiping.xml" htmlUrl="http://opinion.people.com.cn/GB/436867/index.html"/>
+  <outline type="rss" text="壹时评" title="壹时评" xmlUrl="https://Raincloud1234.github.io/people-opinion/feeds_columns/yishiping.xml" htmlUrl="https://opinion.people.com.cn/GB/159301"/>
+  <outline type="rss" text="环球时报社评" title="环球时报社评" xmlUrl="https://Raincloud1234.github.io/people-opinion/feeds_columns/huanqiu-sheping.xml" htmlUrl="https://opinion.people.com.cn"/>
+</body></opml>
